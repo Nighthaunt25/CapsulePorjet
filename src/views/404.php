@@ -6,7 +6,7 @@
 <?php
 render('default', true, [
 	'title' => 'Error',
-	'css' => '404',
+	'css' => 'page/404',
 	'content' => ob_get_clean(),
 ]);
 ?>

@@ -12,9 +12,11 @@
 </head>
 
 <body>
+	<?php render('/header', true, []); ?>
 	<main>
 		<?= $content ?>
 	</main>
+	<?php render('/footer', true, []); ?>
 </body>
 
 </html>
