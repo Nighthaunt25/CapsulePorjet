@@ -1,0 +1,8 @@
+@use '../abstract/index' as *;
+
+h1{
+    margin-bottom: $base-space;
+}
+p{
+    margin-bottom: 0.5rem;
+}

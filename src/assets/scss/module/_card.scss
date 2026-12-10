@@ -1,0 +1,28 @@
+@use "../abstract/index" as *;
+
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-content: center;
+}
+
+
+.card-capsule{
+    height: 10rem;
+    width: 18rem;
+    margin: 3rem 1rem;
+    padding: $base-space;
+    color: white;
+    background-color: #560087;
+    border: 1px solid #fff;
+    border-radius: 15px;
+
+    &__ouvert{
+        background-color: green;
+    }
+    &__fermer{
+        background-color: red;
+    }
+}

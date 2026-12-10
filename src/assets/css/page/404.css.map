@@ -1,1 +1,1 @@
-{"version":3,"sourceRoot":"","sources":[],"names":[],"mappings":"","file":"404.css"}
+{"version":3,"sourceRoot":"","sources":["../../scss/abstract/_variable.scss","../../scss/page/404.scss","../../scss/abstract/_mixin.scss"],"names":[],"mappings":"AAAQ;ACER;EACI;EACA;;ACKA;EDPJ;IAIQ;;;ACJJ;EDAJ;IAOQ","file":"404.css"}

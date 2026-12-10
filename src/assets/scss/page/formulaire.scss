@@ -1,0 +1,30 @@
+@use "../abstract/index" as *;
+
+div{
+    margin: 0.5rem 0rem;
+}
+form{
+    div{
+        display: flex;
+        flex-direction: column;
+        @include media-tablet{
+            flex-direction: row;
+        }
+    }
+}
+
+label{
+    margin-right: $base-space;
+}
+.input-base{
+    @include media-PC{
+        font-size: large;
+        width: 25rem;
+    }
+}
+button{
+    @include media-PC{
+        width: 8rem;
+        height: 2rem;
+    }
+}

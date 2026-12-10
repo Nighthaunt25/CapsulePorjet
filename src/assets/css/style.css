@@ -1,6 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
 * {
   margin: 0;
   padding: 0;
+}
+
+body {
+  background-color: #00ff00;
+  font-family: "Open Sans", sans-serif;
+}
+
+main {
+  padding: 1rem;
+}
+
+h1 {
+  font-weight: 800;
+}
+@media (min-width: 560px) {
+  h1 {
+    text-align: center;
+  }
 }
 
 header {

@@ -1,0 +1,15 @@
+@use "../abstract/index" as *;
+
+body{
+    background-color: #00ff00;
+    font-family: $main-font;
+}
+main{
+    padding: $base-space;
+}
+h1{
+    font-weight:800;
+    @include media-tablet{
+        text-align: center;
+    }
+}

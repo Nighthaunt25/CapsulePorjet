@@ -1,0 +1,12 @@
+@use '../abstract/index' as *;
+
+h1{
+    font-size: 10rem;
+    text-align: center;
+    @include media-tablet{
+        font-size: 20rem;
+    }
+    @include media-PC{
+        font-size: 35rem;
+    }
+}
